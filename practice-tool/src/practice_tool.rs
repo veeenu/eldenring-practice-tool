@@ -581,8 +581,7 @@ impl PracticeTool {
                                 let (a, b, r, s) =
                                     ((m >> 24) & 0xff, (m >> 16) & 0xff, (m >> 8) & 0xff, m & 0xff);
                                 self.position_bufs.iter_mut().for_each(String::clear);
-                                write!(self.position_bufs[0], "m{a:02x}_{b:02x}_{r:02x}_{s:02x}")
-                                    .ok();
+                                write!(self.position_bufs[0], "m{a:02}_{b:02}_{r:02}_{s:02}").ok();
                                 write!(self.position_bufs[1], "{x:.3}").ok();
                                 write!(self.position_bufs[2], "{y:.3}").ok();
                                 write!(self.position_bufs[3], "{z:.3}").ok();
