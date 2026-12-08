@@ -88,7 +88,8 @@ Use this file as a guideline for testing the various features in the practice to
 ## Indicators
 
 - [ ] Game version, IGT, FPS, Animation, ImGui debug info: should show.
-- [ ] Player position, Player velocity: should update as you move.
+- [ ] Player position, Player velocity: should update as you move. The map ID is in decimal, as
+  in the game files (e.g. `m60_...` in the base game overworld, `m61_...` in the DLC overworld).
 - [ ] Player distance: should reset to zero with "Start XYZ", and grow as you move away.
 - [ ] Frame counter: should reset with "Reset".
 
